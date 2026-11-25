@@ -1,0 +1,8 @@
+{
+  "name": "simple-site",
+  "version": "1.0.0",
+  "description": "A minimal site that works as a Render static site or web service",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
